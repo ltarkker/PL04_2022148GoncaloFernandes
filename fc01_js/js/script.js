@@ -101,3 +101,11 @@ if (botaoInscrever) {
         }
     });
 }
+
+// ---------- 7. S3 · Glossário que abre e fecha (só no regras) ----------
+const termoBug = document.querySelector("#termo-bug");
+const defBug = document.querySelector("#def-bug");
+const termoHackathon = document.querySelector("#termo-hackathon");
+const defHackathon = document.querySelector("#def-hackathon");
+const termoCommit = document.querySelector("#termo-commit");
+const defCommit = document.querySelector("#def-commit");
