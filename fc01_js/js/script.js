@@ -28,3 +28,8 @@ if (saudacao) {
         saudacao.textContent = "Boa noite! Bem-vindo ao clube.";
     }
 }
+
+// ---------- 3. Mostrar e esconder (só no index) ----------
+const botaoMais = document.querySelector("#botao-mais");
+const mais = document.querySelector("#mais");
+
