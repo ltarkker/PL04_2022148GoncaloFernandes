@@ -44,4 +44,5 @@ dt[id^="termo-"] {
 /* No escuro, o cinzento do Bootstrap lê-se mal sobre o fundo: clarear */
 [data-bs-theme="dark"] .btn-outline-secondary {
     color: #ced4da;
+    border-color: #ced4da;
 }
