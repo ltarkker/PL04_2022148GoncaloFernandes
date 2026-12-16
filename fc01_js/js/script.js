@@ -60,5 +60,12 @@ if (form) {
     // ao enviar: não sai da página e agradece
     form.addEventListener("submit", function (evento) {
         evento.preventDefault();
+
+        // S4: mensagem curta não passa
+        if (mensagem.value.length < 10) {
+            erro.classList.remove("d-none");
+            resposta.classList.add("d-none");
+            return;
+        }
     });
 }
