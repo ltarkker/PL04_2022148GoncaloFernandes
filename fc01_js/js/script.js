@@ -94,5 +94,10 @@ if (botaoInscrever) {
     botaoInscrever.addEventListener("click", function () {
         inscritos = inscritos + 1;
         spanInscritos.textContent = inscritos;
+
+        if (inscritos >= 20) {
+            botaoInscrever.disabled = true;
+            botaoInscrever.textContent = "Lotação esgotada";
+        }
     });
 }
