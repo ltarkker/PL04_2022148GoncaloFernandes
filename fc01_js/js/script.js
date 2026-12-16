@@ -17,3 +17,7 @@ botaoTema.addEventListener("click", function () {
 
 // ---------- 2. Saudação conforme a hora (só no index) ----------
 const saudacao = document.querySelector("#saudacao");
+
+if (saudacao) {
+    const hora = new Date().getHours();   // 0 a 23
+}
