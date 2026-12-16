@@ -10,4 +10,5 @@
       assim não cortam os lados quando o card fica estreito) */
 .card-img-top {
     aspect-ratio: 16 / 10;
+    object-fit: cover;
 }
