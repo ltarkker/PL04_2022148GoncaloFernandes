@@ -121,3 +121,9 @@ if (termoHackathon) {
         defHackathon.classList.toggle("d-none");
     });
 }
+
+if (termoCommit) {
+    termoCommit.addEventListener("click", function () {
+        defCommit.classList.toggle("d-none");
+    });
+}
