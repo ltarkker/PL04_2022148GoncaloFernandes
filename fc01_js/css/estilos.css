@@ -16,4 +16,5 @@
 /* 3. Alterar o Bootstrap: o botão principal */
 .btn-primary {
     background-color: #1671b9;
+    border-color: #1671b9;
 }
