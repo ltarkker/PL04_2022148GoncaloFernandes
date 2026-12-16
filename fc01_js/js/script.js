@@ -43,3 +43,10 @@ if (botaoMais) {
         }
     });
 }
+
+// ---------- 4. Formulário de contacto (só no contactos) ----------
+const form = document.querySelector("#form-contacto");
+const resposta = document.querySelector("#resposta");
+const erro = document.querySelector("#erro");          // S4
+const mensagem = document.querySelector("#mensagem");
+const contador = document.querySelector("#contador");
