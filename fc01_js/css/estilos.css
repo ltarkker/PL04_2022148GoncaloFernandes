@@ -29,3 +29,7 @@ h2 {
 #botao-tema {
     white-space: nowrap;
 }
+
+/* 6. Glossário (S3): o termo mostra que se pode clicar */
+dt[id^="termo-"] {
+}
