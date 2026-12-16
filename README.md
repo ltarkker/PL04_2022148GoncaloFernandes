@@ -49,3 +49,5 @@ Abrir o ficheiro `fc01_js/index.html` no browser. É preciso ligação à intern
 
 - HTML5
 - CSS3
+- Bootstrap 5.3.9
+- JavaScript
