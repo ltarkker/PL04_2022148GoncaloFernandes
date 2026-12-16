@@ -83,3 +83,16 @@ const ano = document.querySelector("#ano");
 if (ano) {
     ano.textContent = new Date().getFullYear();
 }
+
+// ---------- 6. S2 · Inscrições no horário (só no horario) ----------
+const botaoInscrever = document.querySelector("#botao-inscrever");
+const spanInscritos = document.querySelector("#inscritos");
+
+if (botaoInscrever) {
+    let inscritos = 16;
+
+    botaoInscrever.addEventListener("click", function () {
+        inscritos = inscritos + 1;
+        spanInscritos.textContent = inscritos;
+    });
+}
