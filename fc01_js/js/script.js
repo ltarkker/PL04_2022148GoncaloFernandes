@@ -76,3 +76,10 @@ if (form) {
         contador.textContent = "0 / 500 caracteres";
     });
 }
+
+// ---------- 5. S1 · O ano no rodapé (em todas as páginas) ----------
+const ano = document.querySelector("#ano");
+
+if (ano) {
+    ano.textContent = new Date().getFullYear();
+}
