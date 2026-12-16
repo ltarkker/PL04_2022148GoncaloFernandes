@@ -32,4 +32,5 @@ h2 {
 
 /* 6. Glossário (S3): o termo mostra que se pode clicar */
 dt[id^="termo-"] {
+    cursor: pointer;
 }
