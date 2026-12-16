@@ -115,3 +115,9 @@ if (termoBug) {
         defBug.classList.toggle("d-none");
     });
 }
+
+if (termoHackathon) {
+    termoHackathon.addEventListener("click", function () {
+        defHackathon.classList.toggle("d-none");
+    });
+}
