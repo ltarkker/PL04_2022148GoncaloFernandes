@@ -36,3 +36,5 @@ fc01_js/
 | G3 | Saudação conforme a hora | `index.html` |
 | G4 | Mostrar e esconder os contactos | `index.html` |
 | G5 | Contador de caracteres e agradecimento sem sair da página | `contactos.html` |
+| S1 | Ano do rodapé escrito pelo JavaScript | todas as páginas |
+| S2 | Botão de inscrição até à lotação esgotada (20) | `horario.html` |
