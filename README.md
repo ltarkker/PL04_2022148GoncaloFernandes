@@ -31,3 +31,6 @@ fc01_js/
 
 | Exercício | O que faz | Onde |
 |---|---|---|
+| G1 | Mensagem de teste na consola | todas as páginas |
+| G2 | Botão de modo escuro | todas as páginas |
+| G3 | Saudação conforme a hora | `index.html` |
