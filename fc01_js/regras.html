@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras · Clube de Programação</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark bg-clube" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="" width="30">
+                    Clube de Programação
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir o menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="regras.html">Regras</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horario.html">Horário</a></li>
+                        <li class="nav-item"><a class="nav-link" href="multimedia.html">Multimédia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="paginas/galeria.html">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    </ul>
+                    <button id="botao-tema" class="btn btn-outline-light btn-sm ms-md-3" type="button">Modo escuro</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1 class="mb-4">Regras do clube</h1>
+
+        <section class="mb-4">
+            <h2>As cinco regras</h2>
+            <ol class="list-group list-group-numbered">
+                <li class="list-group-item">Respeita o tempo e as ideias dos colegas.</li>
+                <li class="list-group-item">Pede ajuda sempre que precisares.</li>
+                <li class="list-group-item">Partilha o que aprendeste.</li>
+                <li class="list-group-item">Não copies código sem o perceberes.</li>
+                <li class="list-group-item">Traz o teu portátil ou usa um computador da sala.</li>
+            </ol>
+        </section>
+
+        <section class="mb-4">
+            <h2>Glossário</h2>
+            <p class="text-body-secondary">Clica num termo para veres a definição.</p>
+            <dl>
+                <dt id="termo-bug" class="text-decoration-underline">Bug</dt>
+                <dd id="def-bug" class="d-none">Um erro num programa.</dd>
+                <dt id="termo-hackathon" class="text-decoration-underline">Hackathon</dt>
+                <dd id="def-hackathon" class="d-none">Uma maratona de programação, normalmente em equipa.</dd>
+                <dt id="termo-commit" class="text-decoration-underline">Commit</dt>
+                <dd id="def-commit" class="d-none">Um registo das alterações feitas ao código.</dd>
+            </dl>
+        </section>
+
+        <p><a href="index.html">Voltar ao início</a></p>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0"><small>&copy; <span id="ano"></span> Clube de Programação · TINT1</small></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- o nosso JavaScript, depois do Bootstrap -->
+    <script src="js/script.js"></script>
+</body>
+</html>
