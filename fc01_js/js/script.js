@@ -109,3 +109,9 @@ const termoHackathon = document.querySelector("#termo-hackathon");
 const defHackathon = document.querySelector("#def-hackathon");
 const termoCommit = document.querySelector("#termo-commit");
 const defCommit = document.querySelector("#def-commit");
+
+if (termoBug) {
+    termoBug.addEventListener("click", function () {
+        defBug.classList.toggle("d-none");
+    });
+}
