@@ -34,3 +34,5 @@ fc01_js/
 | G1 | Mensagem de teste na consola | todas as páginas |
 | G2 | Botão de modo escuro | todas as páginas |
 | G3 | Saudação conforme a hora | `index.html` |
+| G4 | Mostrar e esconder os contactos | `index.html` |
+| G5 | Contador de caracteres e agradecimento sem sair da página | `contactos.html` |
