@@ -5,4 +5,12 @@ console.log("O script.js está ligado!");
 const botaoTema = document.querySelector("#botao-tema");
 
 botaoTema.addEventListener("click", function () {
+    const html = document.documentElement;   // o elemento <html>
+    if (html.getAttribute("data-bs-theme") === "dark") {
+        html.setAttribute("data-bs-theme", "light");
+        botaoTema.textContent = "Modo escuro";
+    } else {
+        html.setAttribute("data-bs-theme", "dark");
+        botaoTema.textContent = "Modo claro";
+    }
 });
