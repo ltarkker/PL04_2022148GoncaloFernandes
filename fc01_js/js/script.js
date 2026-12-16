@@ -67,5 +67,12 @@ if (form) {
             resposta.classList.add("d-none");
             return;
         }
+        erro.classList.add("d-none");
+
+        const nome = document.querySelector("#nome").value;
+        resposta.textContent = "Obrigado, " + nome + "! Respondemos em breve.";
+        resposta.classList.remove("d-none");
+        form.reset();
+        contador.textContent = "0 / 500 caracteres";
     });
 }
