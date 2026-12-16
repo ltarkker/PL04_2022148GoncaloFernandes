@@ -21,4 +21,8 @@ fc01_js/
 ├── contactos.html      formulário de contacto
 ├── paginas/
 │   └── galeria.html    galeria de fotografias
+├── css/estilos.css     estilos do clube
+├── js/script.js        JavaScript de todas as páginas
+├── img/                imagens
+└── media/              som e vídeo
 ```
