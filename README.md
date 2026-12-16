@@ -26,3 +26,8 @@ fc01_js/
 ├── img/                imagens
 └── media/              som e vídeo
 ```
+
+## Exercícios
+
+| Exercício | O que faz | Onde |
+|---|---|---|
