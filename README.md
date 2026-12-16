@@ -38,3 +38,5 @@ fc01_js/
 | G5 | Contador de caracteres e agradecimento sem sair da página | `contactos.html` |
 | S1 | Ano do rodapé escrito pelo JavaScript | todas as páginas |
 | S2 | Botão de inscrição até à lotação esgotada (20) | `horario.html` |
+| S3 | Glossário que abre e fecha ao clicar no termo | `regras.html` |
+| S4 | Alerta quando a mensagem tem menos de 10 caracteres | `contactos.html` |
