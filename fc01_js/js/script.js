@@ -50,3 +50,10 @@ const resposta = document.querySelector("#resposta");
 const erro = document.querySelector("#erro");          // S4
 const mensagem = document.querySelector("#mensagem");
 const contador = document.querySelector("#contador");
+
+if (form) {
+    // a cada tecla: conta os caracteres
+    mensagem.addEventListener("input", function () {
+        contador.textContent = mensagem.value.length + " / 500 caracteres";
+    });
+}
