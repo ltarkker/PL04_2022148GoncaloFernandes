@@ -44,3 +44,8 @@ fc01_js/
 ## Como abrir
 
 Abrir o ficheiro `fc01_js/index.html` no browser. É preciso ligação à internet para carregar o Bootstrap e o mapa.
+
+## Tecnologias
+
+- HTML5
+- CSS3
