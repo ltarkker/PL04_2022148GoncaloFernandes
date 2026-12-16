@@ -40,3 +40,8 @@ dt[id^="termo-"] {
 [data-bs-theme="dark"] h2 {
     color: #8cc4f0;
 }
+
+/* No escuro, o cinzento do Bootstrap lê-se mal sobre o fundo: clarear */
+[data-bs-theme="dark"] .btn-outline-secondary {
+    color: #ced4da;
+}
