@@ -36,5 +36,10 @@ const mais = document.querySelector("#mais");
 if (botaoMais) {
     botaoMais.addEventListener("click", function () {
         mais.classList.toggle("d-none");
+        if (mais.classList.contains("d-none")) {
+            botaoMais.textContent = "Mostrar contactos";
+        } else {
+            botaoMais.textContent = "Esconder contactos";
+        }
     });
 }
