@@ -46,6 +46,13 @@
                 <div id="resposta" class="alert alert-success d-none" role="status"></div>
                 <!-- S4: mensagem de erro (escondida) -->
                 <div id="erro" class="alert alert-danger d-none" role="alert">A mensagem é muito curta: escreve pelo menos 10 caracteres.</div>
+
+                <form id="form-contacto" class="card card-body shadow-sm" action="https://httpbin.org/get" method="get">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" name="nome" required>
+                    </div>
+                </form>
             </section>
         </div>
     </main>
