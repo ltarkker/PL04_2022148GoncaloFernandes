@@ -56,4 +56,9 @@ if (form) {
     mensagem.addEventListener("input", function () {
         contador.textContent = mensagem.value.length + " / 500 caracteres";
     });
+
+    // ao enviar: não sai da página e agradece
+    form.addEventListener("submit", function (evento) {
+        evento.preventDefault();
+    });
 }
