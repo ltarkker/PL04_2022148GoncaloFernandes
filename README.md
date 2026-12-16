@@ -40,3 +40,7 @@ fc01_js/
 | S2 | Botão de inscrição até à lotação esgotada (20) | `horario.html` |
 | S3 | Glossário que abre e fecha ao clicar no termo | `regras.html` |
 | S4 | Alerta quando a mensagem tem menos de 10 caracteres | `contactos.html` |
+
+## Como abrir
+
+Abrir o ficheiro `fc01_js/index.html` no browser. É preciso ligação à internet para carregar o Bootstrap e o mapa.
