@@ -33,3 +33,8 @@ if (saudacao) {
 const botaoMais = document.querySelector("#botao-mais");
 const mais = document.querySelector("#mais");
 
+if (botaoMais) {
+    botaoMais.addEventListener("click", function () {
+        mais.classList.toggle("d-none");
+    });
+}
