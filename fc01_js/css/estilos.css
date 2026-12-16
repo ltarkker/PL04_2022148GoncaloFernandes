@@ -1,0 +1,48 @@
+/* Clube de Programação · estilos nossos (lidos depois do Bootstrap) */
+
+/* 1. Uma classe nossa: a cor do clube */
+.bg-clube {
+    background-color: #0b3c5d;
+}
+
+/* 2. Imagens dos cards com a mesma altura
+      (proporção das imagens, 16:10, em vez de uma altura fixa:
+      assim não cortam os lados quando o card fica estreito) */
+.card-img-top {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+/* 3. Alterar o Bootstrap: o botão principal */
+.btn-primary {
+    background-color: #1671b9;
+    border-color: #1671b9;
+}
+
+/* 4. Títulos com a cor do clube */
+h1,
+h2 {
+    color: #0b3c5d;
+}
+
+/* 5. O botão do tema nunca parte em duas linhas */
+#botao-tema {
+    white-space: nowrap;
+}
+
+/* 6. Glossário (S3): o termo mostra que se pode clicar */
+dt[id^="termo-"] {
+    cursor: pointer;
+}
+
+/* Modo escuro: os títulos ficam mais claros */
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2 {
+    color: #8cc4f0;
+}
+
+/* No escuro, o cinzento do Bootstrap lê-se mal sobre o fundo: clarear */
+[data-bs-theme="dark"] .btn-outline-secondary {
+    color: #ced4da;
+    border-color: #ced4da;
+}
