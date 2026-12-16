@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horário · Clube de Programação</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark bg-clube" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="" width="30">
+                    Clube de Programação
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir o menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="regras.html">Regras</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="horario.html">Horário</a></li>
+                        <li class="nav-item"><a class="nav-link" href="multimedia.html">Multimédia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="paginas/galeria.html">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    </ul>
+                    <button id="botao-tema" class="btn btn-outline-light btn-sm ms-md-3" type="button">Modo escuro</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1 class="mb-4">Horário</h1>
+
+        <section class="mb-4">
+            <h2>Horário semanal</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered table-hover caption-top">
+                    <caption>Horário semanal do clube</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Hora</th>
+                            <th scope="col">Terça</th>
+                            <th scope="col">Quinta</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">18h00</th>
+                            <td rowspan="2">Desafio Python</td>
+                            <td>Workshop HTML</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">18h30</th>
+                            <td>Workshop CSS</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">19h00</th>
+                            <td colspan="2">Intervalo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">19h15</th>
+                            <td>Revisão de código</td>
+                            <td>Preparação do hackathon</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2>Inscritos</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered table-hover caption-top">
+                    <caption>Inscritos no clube por curso</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Curso</th>
+                            <th scope="col">1.º ano</th>
+                            <th scope="col">2.º ano</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">LEI</th>
+                            <td>7</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CTeSP DS</th>
+                            <td>4</td>
+                            <td>2</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Total</th>
+                            <td>11</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Total geral</th>
+                            <td colspan="2">16</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- S2: inscrições -->
+            <p class="fs-5">Inscritos: <span id="inscritos" class="fw-bold">16</span></p>
+            <button id="botao-inscrever" class="btn btn-primary" type="button">Inscrever-me</button>
+        </section>
+
+        <section class="mb-4">
+            <h2>Resultados</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered table-hover caption-top">
+                    <caption>Resultados do desafio de outubro</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col" rowspan="2">Equipa</th>
+                            <th scope="colgroup" colspan="2">Problemas resolvidos</th>
+                            <th scope="col" rowspan="2">Pontos</th>
+                        </tr>
+                        <tr>
+                            <th scope="col">Fáceis</th>
+                            <th scope="col">Difíceis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Bits</th>
+                            <td>3</td>
+                            <td>1</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Bytes</th>
+                            <td>2</td>
+                            <td>2</td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pixels</th>
+                            <td>3</td>
+                            <td>0</td>
+                            <td>30</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="3">Equipa vencedora</th>
+                            <td>Bytes</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <p><a href="index.html">Voltar ao início</a></p>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0"><small>&copy; <span id="ano"></span> Clube de Programação · TINT1</small></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- o nosso JavaScript, depois do Bootstrap -->
+    <script src="js/script.js"></script>
+</body>
+</html>
