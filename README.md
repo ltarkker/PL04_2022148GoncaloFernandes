@@ -9,3 +9,9 @@ Ficha PL04 de Tecnologias da Internet I (TINT1).
 ## Sobre o projeto
 
 Site do Clube de Programação, feito com Bootstrap 5.3 e com JavaScript para tornar as páginas interativas.
+
+## Estrutura
+
+```
+fc01_js/
+```
