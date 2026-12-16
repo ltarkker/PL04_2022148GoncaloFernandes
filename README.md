@@ -14,4 +14,9 @@ Site do Clube de Programação, feito com Bootstrap 5.3 e com JavaScript para to
 
 ```
 fc01_js/
+├── index.html          página inicial
+├── regras.html         regras e glossário
+├── horario.html        horário, inscritos e resultados
+├── multimedia.html     logótipo, som, vídeo e mapa
+├── contactos.html      formulário de contacto
 ```
