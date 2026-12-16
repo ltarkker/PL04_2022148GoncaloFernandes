@@ -19,4 +19,6 @@ fc01_js/
 ├── horario.html        horário, inscritos e resultados
 ├── multimedia.html     logótipo, som, vídeo e mapa
 ├── contactos.html      formulário de contacto
+├── paginas/
+│   └── galeria.html    galeria de fotografias
 ```
