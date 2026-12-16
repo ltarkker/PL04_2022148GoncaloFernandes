@@ -20,4 +20,11 @@ const saudacao = document.querySelector("#saudacao");
 
 if (saudacao) {
     const hora = new Date().getHours();   // 0 a 23
+    if (hora < 12) {
+        saudacao.textContent = "Bom dia! Bem-vindo ao clube.";
+    } else if (hora < 20) {
+        saudacao.textContent = "Boa tarde! Bem-vindo ao clube.";
+    } else {
+        saudacao.textContent = "Boa noite! Bem-vindo ao clube.";
+    }
 }
