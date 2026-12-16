@@ -14,3 +14,6 @@ botaoTema.addEventListener("click", function () {
         botaoTema.textContent = "Modo claro";
     }
 });
+
+// ---------- 2. Saudação conforme a hora (só no index) ----------
+const saudacao = document.querySelector("#saudacao");
