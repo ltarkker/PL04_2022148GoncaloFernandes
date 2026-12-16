@@ -12,3 +12,8 @@
     aspect-ratio: 16 / 10;
     object-fit: cover;
 }
+
+/* 3. Alterar o Bootstrap: o botão principal */
+.btn-primary {
+    background-color: #1671b9;
+}
